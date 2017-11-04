@@ -1,8 +1,11 @@
 # Lemmes rejetés
 Les lemmes suivants ont été rejetés
 
-
-
+| lemme rejeté | lemme de substitution | Remarque                                |
+|--------------|-----------------------|-----------------------------------------|
+|`pont1`       | ø                     | Erreur: pas d'entrées pont1, mais deux renvois avant l'entrée pont unique |
+|`pont2`       | `pont`                | Entrée pont en fait unique |
+|`sur1`        | `sor2`                | sur1 est avant tout un renvoi vers sor2 |
 
 # Remarques et observations
 
