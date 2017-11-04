@@ -8,19 +8,6 @@ Pour les noms propres …
 Les lemmes retenus de TL, selon le format de la [Pandora post-correct app](), sont:
 
 ````
-a1
-a2
-a3
-aaatir
-aacier
-aaidier
-aaignier
-aairier
-aaise1
-aaise2
-
-For a complete example, you can fin below the (uncorrected) list of lemmas from Adolf Tobler and Erhard Friedrich Lommatzsch, Altfranzösisches Wörterbuch: édition électronique, ed. Peter Blumenthal and Achim Stein, Stuttgart, 2002:
-
 (s)podïen
 Bernart
 Berte
