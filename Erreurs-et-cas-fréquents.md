@@ -6,14 +6,14 @@ Le but de cet page n'est pas de faire un tutoriel complet à l'annotation du cor
 - ne1 (ne, n', nen) / ne2 (ne, ni, n') (ADVneg / CONcoo)  ; 
 - se (CONsub) / si (ADVgen) ; 
 - en1 (PRE) et en2 (ADV) ; 
-- cant1 (<quando, qui peut être ADVint, ADVsub, CONsub, ADVgen) et cant2 (<quantum) ;
+- cant1 (&lt; quando, qui peut être ADVint, ADVsub, CONsub, ADVgen) et cant2 (&lt; quantum) ;
 - ce1 pronom démonstratif neutre (ço en AN) et ce2 (cis, ce, ces) cf. cel, cest ;
-- TL (aussi AND) distingue :  ainz (< ANTES), avant, au contraire ≠ ainc (< *ANQUE, cf. FEW), jamais (plus rare). Les graphies des manuscrits sont par contre à peu près interchangeables (ainz, ainc, aincs, einz, etc.)
+- TL (aussi AND) distingue :  ainz (&lt; ANTES), avant, au contraire ≠ ainc (&lt; *ANQUE, cf. FEW), jamais (plus rare). Les graphies des manuscrits sont par contre à peu près interchangeables (ainz, ainc, aincs, einz, etc.)
 
 **Attention également à quelques nuances d'étiquetage, selon la doc. de Cattex2009:**
-- « car initial est <ADVgen> lorsqu’il précède un subjonctif d’ordre ou un impératif. Dans 
-les autres cas, il est <CONcoo> » ;
-- « es/as/ais [TL ez] dans la construction es vos est <ADVgen> ».
+- « car initial est `ADVgen` lorsqu’il précède un subjonctif d’ordre ou un impératif. Dans 
+les autres cas, il est `CONcoo` » ;
+- « es/as/ais [TL ez] dans la construction es vos est `ADVgen` ».
 
 # Quelques erreurs à éviter
 
@@ -23,16 +23,16 @@ les autres cas, il est <CONcoo> » ;
 * pas _sarazin_, mais _sarrasin_
 * pas _tenir_, mais _tenir1_
 * pas _des_ mais _des2_
-* pas _mu_ mais _mu1_ (<MUTUS)
+* pas _mu_ mais _mu1_ (&lt; MUTUS)
 * Ogier le _danois_, pas `NOMcom`, mais `NOMpro`
 
-Vérifier qu'il ne reste plus de lemmes inconnus (`<unknown>`).
+Vérifier qu'il ne reste plus de lemmes inconnus (`&lt;unknown&gt;`).
 
 ## Quelques distinctions de lemmes
 
 * chastel (CASTELLUM) ≠ chatel (cheptel)
 * ferrer ≠ ferir (frapper)
-* font1 (fonts baptismaux) ≠ fonz (< FUNDUS, cours d'eau ou fond, etc.)
+* font1 (fonts baptismaux) ≠ fonz (&lt; FUNDUS, cours d'eau ou fond, etc.)
 * mal2 (mât) ≠ mal1 (mal)
 * marz (mois de mars) ≠ marc1 (marc d'argent)
 * mi1 (note de musique) ≠ mi2 (moitié)
@@ -58,10 +58,10 @@ Autre ex. : _Karles mes sire vos rendra toz voz drois_ = Karles rendra toz voz 
 
 **C'est un peu compliqué, chez TL, au niveau des lemmes pour _que_ ** (surtout quand on le confronte à la vision Cattex), qui distingue :
 
-- **que1 (< quam)** : Vergleichspart. ; qu', ke (8; 6; 26) => que comparatif (al. als), par ex. plus tost…que …, plus bel que…, n'en a que…, fors que…, etc. ; dans Cattex, il s'agit du que CONsub, avec le lemme que1 [peut-être aussi que ADVgen, dans ne…que, ne mais que]
-- **que2 (< qui, quem, quam, quod)** : pron. rel., adv. rel. ; qu', ke (8; 9; 18) => que PROrel, (la chose que j'ai mangée…), avec le lemme que2,
-- **que3 (< quid)** : pron. interrog. ; qu', ke (8; 19; 34) => que PROint, avec le lemme que3
-- **que4 (< quia)** : conjunct. ; ques, ke (8; 23; 28) => que conj. sub., (al. daß), par ex. il avint que… ; aussi consécutif, il fist tant que…, etc., dans Cattex, c'est aussi le que CONsub, avec le lemme que4
+- **que1 (&lt; quam)** : Vergleichspart. ; qu', ke (8; 6; 26) => que comparatif (al. als), par ex. plus tost…que …, plus bel que…, n'en a que…, fors que…, etc. ; dans Cattex, il s'agit du que CONsub, avec le lemme que1 [peut-être aussi que ADVgen, dans ne…que, ne mais que]
+- **que2 (&lt; qui, quem, quam, quod)** : pron. rel., adv. rel. ; qu', ke (8; 9; 18) => que PROrel, (la chose que j'ai mangée…), avec le lemme que2,
+- **que3 (&lt; quid)** : pron. interrog. ; qu', ke (8; 19; 34) => que PROint, avec le lemme que3
+- **que4 (&lt; quia)** : conjunct. ; ques, ke (8; 23; 28) => que conj. sub., (al. daß), par ex. il avint que… ; aussi consécutif, il fist tant que…, etc., dans Cattex, c'est aussi le que CONsub, avec le lemme que4
 
 N.B. : Cattex a également un **que ADVgen**, « dans la négation restrictive (ne [...] que) est étiqueté <ADVgen> ; idem dans la construction ne [...] mais [...] que [...] ou ne [...] mais [...] ». On lui donne également le lemme que1. Ex. Franceis se taisent, ne mais que Guenelun.
 
