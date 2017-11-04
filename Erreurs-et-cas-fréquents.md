@@ -29,11 +29,24 @@ Autre ex. : _Karles mes sire vos rendra toz voz drois_ = Karles rendra toz voz 
 
 |     | Masc. et fém.                            | Neutre            | Lemmes TL       |
 |-----|------------------------------------------|-------------------|-----------------|
-| CS  | qui, ki (dial., surt. AN et E., que, ke) | qui, ki ; que, ke | qui ; que2|que3 |
-| CR1 | que, ke                                  | que, ke           | que2|que3       |
+| CS  | qui, ki (dial., surt. AN et E., que, ke) | qui, ki ; que, ke | qui ; que2, que3|
+| CR1 | que, ke                                  | que, ke           | que2, que3      |
 | CR2 | cui, qui ; coi, quoi                     | coi ; quoi        | cui ; coi2      |
 
+**C'est un peu compliqué, chez TL, au niveau des lemmes pour _que_ ** (surtout quand on le confronte à la vision Cattex), qui distingue :
 
+- **que1 (< quam)** : Vergleichspart. ; qu', ke (8; 6; 26) => que comparatif (al. als), par ex. plus tost…que …, plus bel que…, n'en a que…, fors que…, etc. ; dans Cattex, il s'agit du que CONsub, avec le lemme que1 [peut-être aussi que ADVgen, dans ne…que, ne mais que]
+- **que2 (< qui, quem, quam, quod)** : pron. rel., adv. rel. ; qu', ke (8; 9; 18) => que PROrel, (la chose que j'ai mangée…), avec le lemme que2,
+- **que3 (< quid)** : pron. interrog. ; qu', ke (8; 19; 34) => que PROint, avec le lemme que3
+- **que4 (< quia)** : conjunct. ; ques, ke (8; 23; 28) => que conj. sub., (al. daß), par ex. il avint que… ; aussi consécutif, il fist tant que…, etc., dans Cattex, c'est aussi le que CONsub, avec le lemme que4
 
+N.B. : Cattex a également un **que ADVgen**, « dans la négation restrictive (ne [...] que) est étiqueté <ADVgen> ; idem dans la construction ne [...] mais [...] que [...] ou ne [...] mais [...] ». On lui donne également le lemme que1. Ex. Franceis se taisent, ne mais que Guenelun.
 
+## Pronoms personnels
 
+|pers.|                   |Lemme retenu|
+|-----|-------------------|------------|
+|1 sg.|CS  je, …, gié     |  je        | 
+|     |CR me, mei, moi, mi|  je        |
+|2 sg.|CS tu (pic. te)    |tu|
+|     |CR te, tei, toi, ti    |tu|
