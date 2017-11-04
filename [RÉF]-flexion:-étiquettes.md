@@ -1,4 +1,4 @@
-L'étiquetage de la morphologie est fondé sur (Cattex2009_max)[http://bfm.ens-lyon.fr/spip.php?article176], avec 
+L'étiquetage de la morphologie est fondé sur [Cattex2009_max](http://bfm.ens-lyon.fr/spip.php?article176), avec 
 quelques adaptations.
 
 Les étiquettes permises, selon le format de la [Pandora post-correct app]() sont:
