@@ -10,8 +10,8 @@ Le but de cet page n'est pas de faire un tutoriel complet à l'annotation du cor
 - ce1 pronom démonstratif neutre (ço en AN) et ce2 (cis, ce, ces) cf. cel, cest ;
 - TL (aussi AND) distingue :  ainz (< ANTES), avant, au contraire ≠ ainc (< *ANQUE, cf. FEW), jamais (plus rare). Les graphies des manuscrits sont par contre à peu près interchangeables (ainz, ainc, aincs, einz, etc.)
 
-**Attention également à quelques nuances d'étiquetage, selon la doc. de Cattex2009:
--« car initial est <ADVgen> lorsqu’il précède un subjonctif d’ordre ou un impératif. Dans 
+**Attention également à quelques nuances d'étiquetage, selon la doc. de Cattex2009:**
+- « car initial est <ADVgen> lorsqu’il précède un subjonctif d’ordre ou un impératif. Dans 
 les autres cas, il est <CONcoo> » ;
 - « es/as/ais [TL ez] dans la construction es vos est <ADVgen> ».
 
