@@ -15,6 +15,8 @@ Le but de cet page n'est pas de faire un tutoriel complet à l'annotation du cor
 les autres cas, il est <CONcoo> » ;
 - « es/as/ais [TL ez] dans la construction es vos est <ADVgen> ».
 
+# Quelques erreurs à éviter
+
 ## Erreurs observées dues à des modèles de lemmatisation fautifs
 
 * pas _aller_ mais _aler_
@@ -26,7 +28,7 @@ les autres cas, il est <CONcoo> » ;
 
 Vérifier qu'il ne reste plus de lemmes inconnus (`<unknown>`).
 
-# Quelques distinctions
+## Quelques distinctions de lemmes
 
 * chastel (CASTELLUM) ≠ chatel (cheptel)
 * ferrer ≠ ferir (frapper)
