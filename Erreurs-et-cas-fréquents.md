@@ -15,6 +15,27 @@ Le but de cet page n'est pas de faire un tutoriel complet à l'annotation du cor
 les autres cas, il est <CONcoo> » ;
 - « es/as/ais [TL ez] dans la construction es vos est <ADVgen> ».
 
+## Erreurs observées dues à des modèles de lemmatisation fautifs
+
+* pas _aller_ mais _aler_
+* pas _sarazin_, mais _sarrasin_
+* pas _tenir_, mais _tenir1_
+* pas _des_ mais _des2_
+* pas _mu_ mais _mu1_ (<MUTUS)
+* Ogier le _danois_, pas `NOMcom`, mais `NOMpro`
+
+Vérifier qu'il ne reste plus de lemmes inconnus (`<unknown>`).
+
+# Quelques distinctions
+
+* chastel (CASTELLUM) ≠ chatel (cheptel)
+* ferrer ≠ ferir (frapper)
+* font1 (fonts baptismaux) ≠ fonz (< FUNDUS, cours d'eau ou fond, etc.)
+* mal2 (mât) ≠ mal1 (mal)
+* marz (mois de mars) ≠ marc1 (marc d'argent)
+* mi1 (note de musique) ≠ mi2 (moitié)
+* put (adj.) ≠ pute (nom)
+
 # Pronoms
 
 **⚠ pour les pronoms à la distinction entre régime direct (r, le pronom est COD) et régime indirect prépositionnel ou non prépositionnel** (i, le pronom est COI, et se trouve derrière une préposition ou non). 
