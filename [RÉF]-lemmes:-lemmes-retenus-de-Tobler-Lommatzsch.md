@@ -1,11 +1,13 @@
 Les entrées du dictionnaire de Tobler-Lommatzsch (TL), **renvois exceptés**, forment la base du référentiel de lemmes.
-La liste suit la forme donnée
+La liste suit la forme donnée par
+
+Adolf Tobler et Erhard Friedrich Lommatzsch, /Altfranzösisches Wörterbuch: édition électronique/, éd. par Peter Blumenthal et Achim Stein, Stuttgart, 2002.
 
 Quelques adaptations, régularisations ou corrections ont été opérées. Pour les lemmes absents de TL, notamment les lemmes d'adverbes, des entrées ont été créées.
 
 Pour les noms propres …
 
-Les lemmes retenus de TL, selon le format de la [Pandora post-correct app](), sont:
+Les lemmes retenus de TL, selon le format de la [Pandora post-correct app](https://github.com/hipster-philology/pandora-postcorrect-app), sont:
 
 ````
 (s)podïen
