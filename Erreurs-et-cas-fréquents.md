@@ -354,3 +354,9 @@ N.B. : il existe un neutre de l'adj. poss., équivalent au CR masculin (ex. _To
 # Lemmes absents de Tobler-Lommatzsch et ajoutés
 
 Se rapporter à la section des référentiels sur ce wiki.
+
+# Remarques diverses
+
+Selon la norme Cattex, les participes présents doivent être indiqués en tant que tels dans MS, sauf certaines exceptions, explicitées dans le manuel, pour lesquelles l'écart avec le verbe justifie de les étiqueter en adj en MS (et toujours VERppa en M).
+
+Comment traiter le cas des locutions adverbiales, du type « en haut » ?
