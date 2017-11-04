@@ -8,6 +8,12 @@
 
 # Référentiels
 
+## Lemmes
+- [lemmes retenus de Tobler-Lommatzsch](https://github.com/Jean-Baptiste-Camps/Geste/wiki/%5BR%C3%89F%5D-lemmes:-lemmes-retenus-de-Tobler-Lommatzsch)
+- [lemmes rejetés de Tobler Lommatzsch](https://github.com/Jean-Baptiste-Camps/Geste/wiki/%5BR%C3%89F%5D-lemmes:-lemmes-rejet%C3%A9s-de-Tobler-Lommatzsch)
+- [lemmes créés](https://github.com/Jean-Baptiste-Camps/Geste/wiki/%5BR%C3%89F%5D-lemmes:-lemmes-cr%C3%A9%C3%A9s)
+- [lemmes complexes](https://github.com/Jean-Baptiste-Camps/Geste/wiki/%5BR%C3%89F%5D-lemmes:-lemmes-complexes)
+
 ## Morpho-syntaxe (parties du discours)
 
 - [étiquettes](https://github.com/Jean-Baptiste-Camps/Geste/wiki/%5BR%C3%89F%5D-POS:-%C3%A9tiquettes)
