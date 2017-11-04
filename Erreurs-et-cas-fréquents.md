@@ -196,6 +196,8 @@ Les deux paradigmes sont distincts au sg., mais en grande partie communs au pl. 
 							>…</span>)</p></td>
 			</tr>
 		</table>
+
+
 ### Adjectif possessif fort, possesseur unique
 
 <table border="0" cellspacing="0" cellpadding="0">
