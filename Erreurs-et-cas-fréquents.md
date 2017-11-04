@@ -198,7 +198,7 @@ Les deux paradigmes sont distincts au sg., mais en grande partie communs au pl. 
 		</table>
 ### Adjectif possessif fort, possesseur unique
 
-		<table border="0" cellspacing="0" cellpadding="0">
+<table border="0" cellspacing="0" cellpadding="0">
 			<colgroup>
 				<col width="69" />
 				<col width="210" />
@@ -256,7 +256,7 @@ Les deux paradigmes sont distincts au sg., mais en grande partie communs au pl. 
 				<td><p>soes,…</p></td>
 				<td><p>suen</p></td>
 			</tr>
-		</table>
+</table>
 
 ### Possesseurs multiples
 
