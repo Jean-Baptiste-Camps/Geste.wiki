@@ -8,6 +8,7 @@ Les lemmes suivants ont été rejetés
 |`saint1`       | `saint`                | Entrée saint en fait unique |
 |`saint2`       | ø                | Renvoi et non entrée |
 |`sur1`        | `sor2`                | sur1 est avant tout un renvoi vers sor2 |
+|`vos`        | `vos1`                | modification faite pour suivre la pratique du lexique frolex (TreeTagger), mais probablement à corriger |
 
 # Remarques et observations
 
