@@ -5,6 +5,8 @@ Les lemmes suivants ont été rejetés
 |--------------|-----------------------|-----------------------------------------|
 |`pont1`       | ø                     | Erreur: pas d'entrées pont1, mais deux renvois avant l'entrée pont unique |
 |`pont2`       | `pont`                | Entrée pont en fait unique |
+|`saint1`       | `saint`                | Entrée saint en fait unique |
+|`saint2`       | ø                | Renvoi et non entrée |
 |`sur1`        | `sor2`                | sur1 est avant tout un renvoi vers sor2 |
 
 # Remarques et observations
