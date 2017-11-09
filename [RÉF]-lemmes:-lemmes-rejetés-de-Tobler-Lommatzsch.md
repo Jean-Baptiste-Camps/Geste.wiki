@@ -3,6 +3,7 @@ Les lemmes suivants ont été rejetés
 
 | lemme rejeté | lemme de substitution | Remarque                                |
 |--------------|-----------------------|-----------------------------------------|
+|`durement (s.m.)`       | ø                     | Introuvable dans la numérisation de TL; libéré pour être repris par l'adverbe |
 |`pont1`       | ø                     | Erreur: pas d'entrées pont1, mais deux renvois avant l'entrée pont unique |
 |`pont2`       | `pont`                | Entrée pont en fait unique |
 |`saint1`       | `saint`                | Entrée saint en fait unique |
