@@ -4,7 +4,6 @@ Il s'agit, selon le format de la [Pandora post-correct app](https://github.com/h
 
 ````
 a3+le	253
-a3+tant	5
 de+le	160
 en1+le	78
 ja+mais1	25
