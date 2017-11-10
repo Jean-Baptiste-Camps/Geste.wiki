@@ -22383,8 +22383,6 @@ michete
 michier
 microcosme
 midi
-mie1
-mie2
 miel
 mielaz
 mielee
