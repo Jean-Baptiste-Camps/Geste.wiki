@@ -19,6 +19,7 @@ acesmeement lemme du DMF, car pas d'entrée dans TL, mais cité dans acesmer
 aigrement 
 adureement, lemme de Godefroy (absent de TL)
 aigrement
+äireement, adv., à äirier dans TL
 almaafle, terme propre à Otinel (lemme provisoire)
 angoissosement, (entrée angoissos TL)
 arestison, lemme absent de TL, lemme Godefroy utilisé (<DMF ARRESTOISON>, <G arestison>, <AND aretison>)
@@ -35,7 +36,9 @@ coiement, adv. (à coi1 dans TL)
 comunaument, (à comunal dans TL)
 comunement2, adv. à comun dans TL
 cortoisement, adv. (à cortois dans TL)
+crüelment, adv., à crüel dans TL
 damnedeu (renvoi dans TL)
+doucement, adv., à douz dans TL
 dragoncel (renvoi dans TL)
 durement2, adv.
 empoignëor, entrée dans TL avec renvoi à Godefroy
@@ -43,6 +46,8 @@ engrant, adj. (à grant dans TL) (NB: celui-ci fait déjà partie de la liste de
 entrecoup, absent de TL et des autres (hapax ?).
 erranment, adv. (à errer2 dans TL)
 esforcieement, à esforcier2
+estroitement, adv.
+estudïement, nom masc., renvoi à Godefroy dans TL
 faitement, lemme absent de TL, présent dans DMF et G
 fierement
 forment2, (à fort dans TL)
@@ -50,9 +55,13 @@ gentement (TL gent2)
 granment, (à grant dans TL)
 hautement (sous entrée de haut)
 huimais, adv. (à ui dans TL)
+irieement, adv., à irier dans TL
 isnelement, (à isnel dans TL)
+lëaument, adv., à lëal dans TL
+lieement, adv., à lié1 dans TL
 ja+mais1 lorsque jamés graphié en une unité dans le ms. (cf. DMF, AND jamés), sinon, on utilise les deux étiquettes séparément.
 laidement, adv. (renvoi à lait1 dans TL)
+lentement, adv.
 lëaument 
 lieement 
 longement2, (à lonc dans TL)
@@ -61,6 +70,7 @@ menüement (entrée à menu dans TL)
 mescrëant 
 novelement2, TL à novel
 orgoillosement 
+outreement, adv., à outrer dans TL
 par2 (cf. Godefroy, DMF, AND par2) : par adverbe d'intensité (moult par …, trop par…, ou seul avec vb. , ex. li vostre niés que vus par amez tant)
 premierement, adv., (à premier dans TL)
 priveement, (à privé1 dans TL)
@@ -79,6 +89,8 @@ suzsele lemme emprunté à l'AND, car absent de TL
 tendrement, (à tendre dans TL)
 tozjors, adv (absent du TL)
 vaillant (subst.), (à valoir dans TL)
+veraiement, adv., à verai dans TL
 vilment, adv. (à vil1 dans TL)
 vistement
+voirement, adv., à `voir` dans TL
 ````
