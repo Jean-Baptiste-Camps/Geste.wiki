@@ -15,6 +15,7 @@ son4
 NB: avant de créer un lemme d'adverbe (ou un lemme en général), attention à bien vérifier qu'il n'existe pas de lemme homographe déjà existant.
 <!-- TODO: transformer en tableau -->
 ````
+abondanment, adv., cf. TL abonder
 acesmeement lemme du DMF, car pas d'entrée dans TL, mais cité dans acesmer
 aigrement 
 adureement, lemme de Godefroy (absent de TL)
@@ -24,6 +25,7 @@ almaafle, terme propre à Otinel (lemme provisoire)
 angoissosement, (entrée angoissos TL)
 arestison, lemme absent de TL, lemme Godefroy utilisé (<DMF ARRESTOISON>, <G arestison>, <AND aretison>)
 aromancier, création de lemme d’après TL, romancier, cf. Godefroy <G aromancer>. Attestation (hapax!) dans Aspremont P4, comme ver. ppe. au sens d’avoir acquis des compétences linguistiques, avoir appris une langue.
+asprement, adv., cf. TL aspre
 atant, adv, (à tant dans TL)
 atroper lemme absent de TL, lemme Godefroy/DMF utilisé
 autrement, adv. (à autre dans TL)
@@ -31,15 +33,19 @@ autrier, adv. substantivé (à ier dans TL)
 belement, (à bel1 dans TL)
 bonement, adv., à bon dans TL
 cantque (PROrel), sous entrée de cant2 dans TL
-ceelement, (à céler1 dans TL)
+celeement, adv. (à céler1 dans TL)
+certainement, adv., à certain dans TL
 coiement, adv. (à coi1 dans TL)
 comunaument, (à comunal dans TL)
 comunement2, adv. à comun dans TL
 cortoisement, adv. (à cortois dans TL)
 crüelment, adv., à crüel dans TL
+desmesureement, adv., à desmesurer dans TL
 damnedeu (renvoi dans TL)
+desmesureement, adv.
 doucement, adv., à douz dans TL
 dragoncel (renvoi dans TL)
+droitement, adv., à droit dans TL
 durement2, adv.
 empoignëor, entrée dans TL avec renvoi à Godefroy
 engrant, adj. (à grant dans TL) (NB: celui-ci fait déjà partie de la liste de la version numérique de TL)
@@ -88,6 +94,7 @@ solement2, adv. (à sol1 dans le TL)
 suzsele lemme emprunté à l'AND, car absent de TL
 tendrement, (à tendre dans TL)
 tozjors, adv (absent du TL)
+umblement, adv., à umble dans TL
 vaillant (subst.), (à valoir dans TL)
 veraiement, adv., à verai dans TL
 vilment, adv. (à vil1 dans TL)
