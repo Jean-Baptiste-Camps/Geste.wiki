@@ -6,6 +6,8 @@ Les lemmes suivants ont été rejetés
 |`durement (s.m.)`       | ø                     | Introuvable dans la numérisation de TL; libéré pour être repris par l'adverbe |
 |`mie1`       | mie                     | mie2 est un renvoi |
 |`mie2`       | ø                     | renvoi |
+|`pere1`       | pere                     |  |
+|`pere2`       | ø                     | renvoi à pejor |
 |`pont1`       | ø                     | Erreur: pas d'entrées pont1, mais deux renvois avant l'entrée pont unique |
 |`pont2`       | `pont`                | Entrée pont en fait unique |
 |`saint1`       | `saint`                | Entrée saint en fait unique |
