@@ -9,6 +9,8 @@ Les lemmes suivants ont été rejetés
 |`saint1`       | `saint`                | Entrée saint en fait unique |
 |`saint2`       | ø                | Renvoi et non entrée |
 |`sur1`        | `sor2`                | sur1 est avant tout un renvoi vers sor2 |
+|`trois1`        | `trois`                | trois2 est un renvoi |
+|`trois2`        | ø                | trois2 est un renvoi |
 |`vos`        | `vos1`                | modification faite pour suivre la pratique du lexique frolex (TreeTagger), mais probablement à corriger |
 
 # Remarques et observations
