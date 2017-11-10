@@ -24,6 +24,7 @@ aigrement
 almaafle, terme propre à Otinel (lemme provisoire)
 angoissosement, (entrée angoissos TL)
 arestison, lemme absent de TL, lemme Godefroy utilisé (<DMF ARRESTOISON>, <G arestison>, <AND aretison>)
+argenté, n.m., TL argenter
 aromancier, création de lemme d’après TL, romancier, cf. Godefroy <G aromancer>. Attestation (hapax!) dans Aspremont P4, comme ver. ppe. au sens d’avoir acquis des compétences linguistiques, avoir appris une langue.
 asprement, adv., cf. TL aspre
 atant, adv, (à tant dans TL)
@@ -78,6 +79,8 @@ novelement2, TL à novel
 orgoillosement 
 outreement, adv., à outrer dans TL
 par2 (cf. Godefroy, DMF, AND par2) : par adverbe d'intensité (moult par …, trop par…, ou seul avec vb. , ex. li vostre niés que vus par amez tant)
+pesant, n.m., TL à peser
+pieç'a, TL à piece
 premierement, adv., (à premier dans TL)
 priveement, (à privé1 dans TL)
 prodome, (à pro dans TL)
