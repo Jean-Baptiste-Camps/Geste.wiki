@@ -28,6 +28,7 @@ atroper lemme absent de TL, lemme Godefroy/DMF utilisé
 autrement, adv. (à autre dans TL)
 autrier, adv. substantivé (à ier dans TL)
 belement, (à bel1 dans TL)
+bonement, adv., à bon dans TL
 cantque (PROrel), sous entrée de cant2 dans TL
 ceelement, (à céler1 dans TL)
 coiement, adv. (à coi1 dans TL)
