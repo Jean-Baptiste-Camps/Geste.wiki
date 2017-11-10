@@ -3,6 +3,7 @@ Les lemmes suivants ont été rejetés
 
 | lemme rejeté | lemme de substitution | Remarque                                |
 |--------------|-----------------------|-----------------------------------------|
+|`acointer`       | `acointier`                     | coquille dans la numérisation TL|
 |`durement (s.m.)`       | ø                     | Introuvable dans la numérisation de TL; libéré pour être repris par l'adverbe |
 |`mie1`       | mie                     | mie2 est un renvoi |
 |`mie2`       | ø                     | renvoi |
