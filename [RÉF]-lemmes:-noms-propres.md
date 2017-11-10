@@ -177,6 +177,7 @@ Mahumet	58
 Maine	1
 Malfroit	1
 Mallo	2
+Mansois	1
 Maragunde	1
 Marche	1
 Marie	17
