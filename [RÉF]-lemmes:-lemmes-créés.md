@@ -33,6 +33,7 @@ autrement, adv. (à autre dans TL)
 autrier, adv. substantivé (à ier dans TL)
 belement, (à bel1 dans TL)
 bonement, adv., à bon dans TL
+bon+ëur, subst., à bon dans TL
 cantque (PROrel), sous entrée de cant2 dans TL
 celeement, adv. (à céler1 dans TL)
 certainement, adv., à certain dans TL
@@ -79,11 +80,13 @@ menüement (entrée à menu dans TL)
 mescrëant 
 novelement2, TL à novel
 orgoillosement 
+or1+mier, subst.
 outreement, adv., à outrer dans TL
 par2 (cf. Godefroy, DMF, AND par2) : par adverbe d'intensité (moult par …, trop par…, ou seul avec vb. , ex. li vostre niés que vus par amez tant)
 pesant, n.m., TL à peser
 pieç'a, TL à piece
 premierement, adv., (à premier dans TL)
+prester, verbe, présent dans le TL imprimé
 priveement, (à privé1 dans TL)
 prodome, (à pro dans TL)
 renois, (absent de TL, G, AND) lemme du DMF
