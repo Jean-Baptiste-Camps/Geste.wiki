@@ -37,6 +37,7 @@ cantque (PROrel), sous entrée de cant2 dans TL
 celeement, adv. (à céler1 dans TL)
 certainement, adv., à certain dans TL
 coiement, adv. (à coi1 dans TL)
+combatant, subst., à combatre dans TL
 comunaument, (à comunal dans TL)
 comunement2, adv. à comun dans TL
 cortoisement, adv. (à cortois dans TL)
@@ -66,6 +67,7 @@ irieement, adv., à irier dans TL
 isnelement, (à isnel dans TL)
 lëaument, adv., à lëal dans TL
 lieement, adv., à lié1 dans TL
+ja+il, adv. et pro. pers.
 ja+mais1 lorsque jamés graphié en une unité dans le ms. (cf. DMF, AND jamés), sinon, on utilise les deux étiquettes séparément.
 laidement, adv. (renvoi à lait1 dans TL)
 lentement, adv.
@@ -102,5 +104,6 @@ vaillant (subst.), (à valoir dans TL)
 veraiement, adv., à verai dans TL
 vilment, adv. (à vil1 dans TL)
 vistement
+vivant, subst., à vivre1 dans TL
 voirement, adv., à `voir` dans TL
 ````
