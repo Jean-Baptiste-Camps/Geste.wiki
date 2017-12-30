@@ -31,12 +31,14 @@ atant, adv, (à tant dans TL)
 atroper lemme absent de TL, lemme Godefroy/DMF utilisé
 autrement, adv. (à autre dans TL)
 autrier, adv. substantivé (à ier dans TL)
+avenant, subst., à avenir dans TL
 belement, (à bel1 dans TL)
 bonement, adv., à bon dans TL
 bon+ëur, subst., à bon dans TL
 cantque (PROrel), sous entrée de cant2 dans TL
 celeement, adv. (à céler1 dans TL)
 certainement, adv., à certain dans TL
+chierement, adv., à chier dans TL
 coiement, adv. (à coi1 dans TL)
 combatant, subst., à combatre dans TL
 comunaument, (à comunal dans TL)
@@ -55,6 +57,8 @@ engrant, adj. (à grant dans TL) (NB: celui-ci fait déjà partie de la liste de
 entrecoup, absent de TL et des autres (hapax ?).
 erranment, adv. (à errer2 dans TL)
 esforcieement, à esforcier2
+espoir2, adv., à esperer dans TL (et subst. espoir existe)
+estant, subst., à ester dans TL
 estroitement, adv.
 estudïement, nom masc., renvoi à Godefroy dans TL
 faitement, lemme absent de TL, présent dans DMF et G
@@ -63,6 +67,7 @@ forment2, (à fort dans TL)
 gentement (TL gent2)
 granment, (à grant dans TL)
 hautement (sous entrée de haut)
+he_las, interj., à las dans TL
 huimais, adv. (à ui dans TL)
 irieement, adv., à irier dans TL
 isnelement, (à isnel dans TL)
@@ -76,6 +81,7 @@ lëaument
 lieement 
 longement2, (à lonc dans TL)
 malement, adv (à mal dans TL)
+mauvaisement, adv., à mauvais dans TL
 menüement (entrée à menu dans TL)
 mescrëant 
 novelement2, TL à novel
@@ -83,6 +89,7 @@ orgoillosement
 or1+mier, subst.
 outreement, adv., à outrer dans TL
 par2 (cf. Godefroy, DMF, AND par2) : par adverbe d'intensité (moult par …, trop par…, ou seul avec vb. , ex. li vostre niés que vus par amez tant)
+partot, adv., à par dans TL
 pesant, n.m., TL à peser
 pieç'a, TL à piece
 premierement, adv., (à premier dans TL)
@@ -97,6 +104,7 @@ resplendre, (renvoi à resplendir dans TL)
 saint, nous retenons ce lemme saint, et pas saint1 du TL numérique, car l’entrée supposément saint2 est en fait un renvoi à seing.
 saintisme (adj.), (à saint1 dans TL)
 sëurement2, (à sëur dant TL)
+simplement, adv., à simple dans TL
 sobitement (sous entrée de sobit que nous autonomisons)
 solement2, adv. (à sol1 dans le TL)
 suzsele lemme emprunté à l'AND, car absent de TL
