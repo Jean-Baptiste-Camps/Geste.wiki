@@ -45,9 +45,9 @@ comunaument, (à comunal dans TL)
 comunement2, adv. à comun dans TL
 cortoisement, adv. (à cortois dans TL)
 crüelment, adv., à crüel dans TL
-desmesureement, adv., à desmesurer dans TL
 damnedeu (renvoi dans TL)
-desmesureement, adv.
+delivrement2, adv., à delivre1 dans TL
+desmesureement, adv., à desmesurer dans TL
 doucement, adv., à douz dans TL
 dragoncel (renvoi dans TL)
 droitement, adv., à droit dans TL
@@ -56,6 +56,7 @@ empoignëor, entrée dans TL avec renvoi à Godefroy
 engrant, adj. (à grant dans TL) (NB: celui-ci fait déjà partie de la liste de la version numérique de TL)
 entrecoup, absent de TL et des autres (hapax ?).
 erranment, adv. (à errer2 dans TL)
+errant, adv., à errer2 dans TL
 esforcieement, à esforcier2
 espoir2, adv., à esperer dans TL (et subst. espoir existe)
 estant, subst., à ester dans TL
@@ -78,6 +79,7 @@ ja+mais1 lorsque jamés graphié en une unité dans le ms. (cf. DMF, AND jamés)
 laidement, adv. (renvoi à lait1 dans TL)
 lentement, adv.
 lëaument 
+le+quel1, pr. interr.
 lieement 
 longement2, (à lonc dans TL)
 malement, adv (à mal dans TL)
@@ -89,6 +91,7 @@ orgoillosement
 or1+mier, subst.
 outreement, adv., à outrer dans TL
 par2 (cf. Godefroy, DMF, AND par2) : par adverbe d'intensité (moult par …, trop par…, ou seul avec vb. , ex. li vostre niés que vus par amez tant)
+pardevant, adv.
 partot, adv., à par dans TL
 pesant, n.m., TL à peser
 pieç'a, TL à piece
