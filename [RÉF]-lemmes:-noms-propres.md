@@ -126,6 +126,7 @@ Carsaude	13
 Carthage   	1
 Castele	1
 Chalons  	2
+Champagne       1
 Charlemagne	28
 Charles	180
 Chartres 	3
