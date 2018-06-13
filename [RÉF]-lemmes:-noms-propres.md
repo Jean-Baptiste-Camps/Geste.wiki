@@ -4,6 +4,7 @@ Il s'agit, avec leurs fréquences, de:
 ````
 Abel	2
 Abilant	1
+Acension         2
 Adam	2
 Adragant	2
 Affricant	1
@@ -73,6 +74,7 @@ Balesgués	1
 Balsadrin	1
 Balsami	6
 Balsan	2
+Ban     2
 Baratrun	2
 Barbarez	4
 Barbarie	3
@@ -109,6 +111,7 @@ Bordeaux	4
 Borgogne	68
 Borguignon	6
 Bove	1
+Brabançon        1
 Brachant	1
 Bretaigne	4
 Breton	5
@@ -138,6 +141,7 @@ Claver	1
 Clermont	1
 Clovis 	20
 Clye	1
+Cöart    1
 Cordes	4
 Cormande	1
 Cornicas	5
@@ -191,6 +195,7 @@ Estorgi	1
 Estout	24
 Estult	2
 Europe	1
+Evangile   2
 Eve	2
 Fabur 	1
 Fauchet	1
@@ -226,9 +231,11 @@ Gaifier	1
 Galatas	1
 Galatïel	2
 Galdin	2
+Gales 9
 Galice	3
 Galïen	13
 Galier	1
+Galois      10
 Galter	12
 Ganelon	17
 Ganor	1
@@ -254,6 +261,8 @@ Golias	1
 Gondri	1
 Gorhant	1
 Grece 	2
+Gregois     23
+Grieu       13
 Guaïte	1
 Guenes	1
 Gui 	245
@@ -277,10 +286,12 @@ Hue	2
 Huidelon	152
 Ienor 	1
 Inde	2
+Irois    2
 Isoart	1
 Ivorie	1
 Jacobé 	1
 Jaques	1
+Jehan        55
 Jherusalem	3
 Jhesu	30
 Joceram	8
@@ -291,7 +302,9 @@ Joseph	2
 Josué 	2
 Jovin	3
 Judas 	3
+Jüif     2
 Jupiter	3
+Keu      6
 L’Estoile	1
 Lambert	2
 Landon	2
@@ -407,8 +420,10 @@ Pamers	2
 Pampelune	2
 Parant	1
 Paris	17
+Pasque   2
 Pavie	5
 Pennepie	2
+Pentecoste      7
 Pepin	5
 Perche	1
 Pere	1
@@ -477,6 +492,7 @@ Savari	8
 Seies	2
 Seine	2
 Senechaul 	5
+Sesne     14
 Simon	3
 Sinagon	1
 Soigne	1
@@ -488,6 +504,7 @@ Talot	5
 Tanor	1
 Tartarie	1
 Tartarun	1
+Taulas          1
 Tebald	1
 Termes	1
 Terri	3
@@ -495,17 +512,20 @@ Terrion	1
 Tervagant	12
 Thiebaus	4
 Thierri	18
+Tïois   6
 Tolosant	1
 Tolose	7
 Ton	5
 Tost-Saine	1
+Trace           1
+Trebuchet       1
 Triamodes	1
 Troias	3
 Troien	1
-Troies	2
+Troie	2
 Troinchesoué  1	
 Tudale	1
-Turc	32
+Turc	34
 Turcois	1
 Turcople	1
 Turnevent	2
@@ -520,7 +540,9 @@ Vianne 	2
 Viennois	1
 Volant	3
 Wissant	2
-Ysorez	6
+Yder   11
+Ysoré	6
+Yvain    157
 Yvoire	6
 Yvon	6
 Zacariel	1
