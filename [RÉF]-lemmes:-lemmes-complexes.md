@@ -25,7 +25,7 @@ or1+mier     3
 trois+cent	4
 set+vint      1
 trois+mil1       3
-vint+cinc 1
+vint+cinc 2
 vint+sis2    3
 catre+cent    9
 set+cent     2
@@ -39,8 +39,13 @@ trente+mil1    6
 vint+set       2
 dis1+mil1      15
 carante+cinc     1
-vint+catre       1
+vint+catre       2
 doze+mil1    2
 deus+cent      1
 cincante+mil1     1
+vint+un    1
+dis1+uit    1
+vint+trois    1
+dis1+set      1
+
 ````
