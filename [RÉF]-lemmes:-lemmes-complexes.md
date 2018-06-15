@@ -14,6 +14,7 @@ ne1+il	58
 por2+coi2	2
 pute+gent1	2
 que4+il	1
+que2+il    2
 qui+il	7
 se+il	1
 se+le	1
