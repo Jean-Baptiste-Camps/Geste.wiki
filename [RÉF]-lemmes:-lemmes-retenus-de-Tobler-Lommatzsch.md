@@ -706,7 +706,6 @@ afloré
 aflïement
 afoberter
 afolement
-afoler
 afoletir
 afolëure
 afondement
@@ -1588,7 +1587,6 @@ aperecier
 aperecir
 aperitif
 apersoner
-apert
 aperteté
 apertir
 apertise
@@ -2102,7 +2100,6 @@ assoignantir
 assoleillier
 assoler
 assomement
-assomer
 asson
 assoncïon
 assoplir
@@ -4969,7 +4966,6 @@ chavoner
 chavëiz
 chavëure
 chemin
-cheminee
 cheminel
 cheminer
 cheminon
@@ -9641,7 +9637,6 @@ dromedaire
 dromel
 dromoncel
 dromont
-dru
 druge
 drugeman
 drugier
@@ -12855,7 +12850,6 @@ escrivement
 escrivëor
 escroier
 escroire
-escrois
 escroissance
 escroissement1
 escroissement2
@@ -14933,7 +14927,6 @@ festacle
 festage1
 festage2
 festal
-feste
 festelete
 fester
 festier
@@ -15363,8 +15356,6 @@ fläute
 fläutel
 fläutele
 fläuteler
-fläuter1
-fläuter2
 fläutëor
 flüe
 flüement
@@ -19776,7 +19767,6 @@ juriste
 jurëor
 jus1
 jus2
-jus3
 jusque
 jusquement
 jusquiame
@@ -22598,8 +22588,6 @@ moiier2
 moillerois
 moilleron
 moilleré
-moillier
-moillier1
 moillëure
 moilon1
 moilon2
@@ -25927,8 +25915,6 @@ perdrïel1
 perdrïel2
 perdrïet
 perdrïor
-pere1
-pere2
 perece
 perecier
 peregrin
@@ -26926,8 +26912,6 @@ ponderos
 ponderosité
 pondre
 ponnage
-pont1
-pont2
 pontage
 pontel
 pontelage
@@ -31675,8 +31659,6 @@ sain
 sainee
 saineté
 saingne
-saint1
-saint2
 saintefi
 saintefiier
 saintefiëor
@@ -33798,7 +33780,6 @@ supost
 suppüail
 supracelestïal
 sur-
-sur1
 sur2
 sure
 surece
@@ -36541,7 +36522,6 @@ viroler
 viron1
 viron2
 vironer
-vis
 vis:_a_vis
 visable
 visage
