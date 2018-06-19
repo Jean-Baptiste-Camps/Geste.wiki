@@ -27582,6 +27582,7 @@ previsif
 previsïon
 prevolacïon
 prevolant
+prevost
 prevostage
 prevostaire
 prevoste
