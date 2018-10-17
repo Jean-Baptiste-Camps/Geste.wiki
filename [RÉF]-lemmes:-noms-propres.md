@@ -280,6 +280,7 @@ Haton	6
 Helis	1
 Hernaut	1
 Hertald	1
+Hervis 
 Hongrie	1
 Honoré	1
 Hue	2
