@@ -5,6 +5,7 @@ Il s'agit, avec leurs fréquences, de:
 Abel	2
 Abilant	1
 Acension         2
+Achar
 Adam	2
 Adragant	2
 Affricant	1
@@ -16,6 +17,7 @@ Aigremunt	1
 Ais	2
 Akael	1
 Albert	1
+Aleaumes
 Alemaigne	1
 Alemant	12
 Alepantin	2
@@ -29,6 +31,8 @@ Almarie	4
 Alori	6
 Amachor	1
 Amaudros	1
+Amaurri
+Amiens
 Amirez	3
 Amorazin	1
 Angevin	3
@@ -60,8 +64,10 @@ Aucipier	1
 Aude	7
 Augorie	14
 Ausai	10
+Ausois
 Aüste	3
 Auviler	1
+Avalois
 Avalon	1
 Avenant  	9
 Averenches	2
@@ -75,6 +81,7 @@ Balsadrin	1
 Balsami	6
 Balsan	2
 Ban     2
+Bar
 Baratrun	2
 Barbarez	4
 Barbarie	3
@@ -82,8 +89,14 @@ Basin	1
 Basme 	7
 Baudas 	1
 Baudoïn	2
+Baudri
 Baufort  	11
+Baugi
 Baviere	11
+Bealvez
+Beauvoisin
+Begonet
+Begues
 Belamer	2
 Belduit	1
 Belebarbe	1
@@ -93,12 +106,15 @@ Belliant	1
 Belveisin	1
 Benoas	1
 Berart	34
+Beraut
 Berengier	2
 Berri	1
 Berruiier	3
 Bertoloi	1
 Bertrant	95
 Betlïant	2
+Biatrix
+Biaugeu
 Bigot	1
 Bisterne  	3
 Blachart	1
@@ -106,8 +122,10 @@ Bleives	1
 Boïdans	7
 Bonivam	1
 Bonivent	1
+Boorges
 Boquerie	1
 Bordeaux	4
+Bordelois
 Borgogne	68
 Borguignon	6
 Bove	1
@@ -117,12 +135,14 @@ Bretaigne	4
 Breton	5
 Brihan	1
 Bruiant	3
+Bruiieres
 Bucie	2
 Butor	1
 Caïfas	1
 Caïn	1
 Calabre	2
 Cambrai  	1
+Cambroisi
 Carion	3
 Carmel	2
 Carsaude	13
@@ -133,13 +153,16 @@ Champagne       1
 Charlemagne	28
 Charles	180
 Chartres 	3
+Chol
 Clareice	1
 Clarel	60
+Clarenbaut
 Clariados	1
 Clarvent	1
 Claver	1
 Clermont	1
 Clovis 	20
+Clugny
 Clye	1
 Cöart    1
 Cordes	4
@@ -148,6 +171,7 @@ Cornicas	5
 Corpion	1
 Corsabrez	6
 Corteine	2
+Crespi
 Crestiien	2
 Crist	4
 Curçuse	30
@@ -165,6 +189,7 @@ Desramé	1
 Didier  	1
 Dieu	283
 Dijon	1
+Doon
 Dotalien  	1
 Douce-Joie	1
 Dragolan	15
@@ -195,21 +220,27 @@ Estorgi	1
 Estout	24
 Estult	2
 Europe	1
+Eustaice
 Evangile   2
 Eve	2
 Fabur 	1
 Fauchet	1
+Fauconnet
 Faue	1
 Fauvel	2
 Femelie	1
+Fere
 Fernagu	13
 Fescamp	1
 Fierabras	11
 Flamenc	6
+Flandres
 Flandrine	4
+Floires
 Floovant 	170
 Flore 	33
 Florete	11
+Flori
 Florïant	4
 Floripas	3
 Fluri	3
@@ -224,13 +255,16 @@ Fourré	4
 Franc	27
 France	138
 François	105
+Frobierge
 Fromer	2
+Fromondin
 Fromund	3
 Gabriel	1
 Gaifier	1
 Galatas	1
 Galatïel	2
 Galdin	2
+Galeran
 Gales 9
 Galice	3
 Galïen	13
@@ -240,12 +274,15 @@ Galter	12
 Ganelon	17
 Ganor	1
 Garin	4
+Garinet
+Garlain
 Garnier	5
 Garsande	1
 Garsie	65
 Gascoigne	2
 Gascon	2
 Gatanie	1
+Gaudin
 Gaunin	1
 Gautier	1
 Gefrei	5
@@ -253,31 +290,44 @@ Gerin	2
 Gete	1
 Gile	5
 Girard	9
+Girbert
 Giriers	2
 Girond	1
 Gironde	1
+Gironville
 Godefroi	1
+Godin
 Golias	1
 Gondri	1
+Gorde
 Gorhant	1
+Grant
 Grece 	2
 Gregois     23
 Grieu       13
 Guaïte	1
 Guenes	1
 Gui 	245
+Guichart
 Guilaume	1
 Guilemer	5
 Guimer	3
 Guinemant	8
 Guion	1
 Gurtam  	1
+Haim
 Hainuier	1
 Halteclere	1
 Hardoïn	1
 Hardré	7
 Haton	6
 Helis	1
+Heluïs
+Henri
+Herbert
+Hernaïs
+Hernaudet
+Hernaudin
 Hernaut	1
 Hertald	1
 Hervis 
@@ -286,15 +336,18 @@ Honoré	1
 Hue	2
 Huidelon	152
 Ienor 	1
+Iosselin
 Inde	2
 Irois    2
 Isoart	1
+Issère
 Ivorie	1
 Jacobé 	1
 Jaques	1
 Jehan        55
 Jherusalem	3
 Jhesu	30
+Joceaumes
 Joceram	8
 Jocere	1
 Joces	1
@@ -308,18 +361,25 @@ Jupiter	3
 Keu      6
 L’Estoile	1
 Lambert	2
+Lancelin
 Landon	2
 Lanquadin	2
+Late
+Lavardin
 Lazare	4
 Le_Groing	2
 Le_Mans	1
 Lengres	8
+Lens
+Liege
 Liemart  	1
+Lions
 Loerenc	4
 Lohereine  	1
 Loier	1
 Longis	7
 Loon	6
+Luceborc
 Ludie	1
 Luiserne	39
 Lumbardie	14
@@ -333,6 +393,8 @@ Mallo	2
 Malpin	2
 Malveisin	2
 Manpriam  	1
+Mans
+Mansel
 Mansois	1
 Maragunde	1
 Marche	1
@@ -341,7 +403,10 @@ Marguerite	1
 Marie	32
 Marne	1
 Marsilie	6
+Martel
+Martine
 Martoires	1
+Mason
 Maucion	5
 Maudaires 	16
 Maudarans	23
@@ -357,11 +422,18 @@ Melïens	2
 Mellee	8
 Menïant	1
 Meque	1
+Mer
+Mès
 Migrados	4
 Miles	1
+Moçon
+Monclin
+Mondaussois
 Mondidier	13
 Mongiu	1
 Monjardin	1
+Mont
+Mont-Loon
 Mont-Martre	2
 Montcler	1
 Montefier	1
@@ -371,6 +443,7 @@ Montorgueil	34
 Montpellier	2
 Mor	1
 Moran	3
+Moriane
 Morillon	2
 Morin	1
 Mortiséor  	1
@@ -392,6 +465,8 @@ Nantes	1
 Navare	2
 Nazre	2
 Neel	1
+Nesil
+Neu
 Nevers	1
 Ninivent	6
 Nobles	3
@@ -410,6 +485,7 @@ Oriande	1
 Orïent	4
 Orliens	3
 Orquenois	1
+Orri
 Osteriche  	2
 Ote	2
 Otinel	160
@@ -433,14 +509,19 @@ Perse	1
 Persie	25
 Pieregort	1
 Pierre	4
+Pierrelate
 Pilate	1
 Pinar 	3
 Pinel	2
 Piscenie	1
+Plaiseïs
 Plesence	2
 Podras	1
 Poille	1
+Poinçon
+Poissi
 Poitevin	3
+Pré
 Priant	1
 Provencel	3
 Puier	5
@@ -449,11 +530,17 @@ Raul	1
 Rausier	1
 Reims	3
 Reiner	8
+Renaut
 Ricard	2
 Richart	21
 Richier	196
+Rigaudin
+Rigaut
 Rin	3
+Riuns
+Riviers
 Robert	1
+Roge
 Roincevaux	3
 Rollant	152
 Romaigne	1
@@ -461,6 +548,7 @@ Romanie 	2
 Rome	3
 Rosette	4
 Rosie	1
+Rossillon
 Rotold	2
 Rouen	1
 Rues	1
@@ -477,7 +565,9 @@ Saint-Michel	1
 Saint-Omer	4
 Saint-Privé 	1
 Saint-Rémi	1
+Saint-Seurin
 Saint-Vincent	3
+Sainte-Marie
 Saisoigne	1
 Salatrés	1
 Salemon	1
@@ -493,10 +583,12 @@ Savari	8
 Seies	2
 Seine	2
 Senechaul 	5
+Senlis
 Sesne     14
 Simon	3
 Sinagon	1
 Soigne	1
+Soissons
 Sulïant	1
 Sulie	3
 Sydonie	1
@@ -513,10 +605,13 @@ Terrion	1
 Tervagant	12
 Thiebaus	4
 Thierri	18
+Thomas
 Tïois   6
+Tir
 Tolosant	1
 Tolose	7
 Ton	5
+Tonnoire
 Tost-Saine	1
 Trace           1
 Trebuchet       1
@@ -533,10 +628,18 @@ Turnevent	2
 Turpin	29
 Tyre	2
 Urbain	7
+Val-Parfonde
+Valence
 Valon	1
+Vanduel
+Vane
 Vaucaire	1
 Vaugris	1
+Vaunuble
+Vedon
 Verceles	5
+Verdun
+Vermendois
 Vianne 	2
 Viennois	1
 Volant	3
