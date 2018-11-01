@@ -30,6 +30,7 @@ areeement, adv., à areer dans TL
 arestison, lemme absent de TL, lemme Godefroy utilisé (<DMF ARRESTOISON>, <G arestison>, <AND aretison>)
 argenté, n.m., TL argenter
 aromancier, création de lemme d’après TL, romancier, cf. Godefroy <G aromancer>. Attestation (hapax!) dans Aspremont P4, comme ver. ppe. au sens d’avoir acquis des compétences linguistiques, avoir appris une langue.
+asouvenir, v.
 asprement, adv., cf. TL aspre
 atant, adv, (à tant dans TL)
 atroper lemme absent de TL, lemme Godefroy/DMF utilisé
@@ -105,6 +106,7 @@ irieement, adv., à irier dans TL
 isnelement, adv., à isnel dans TL
 ja+il, adv. et pro. pers.
 ja+mais1 lorsque jamés graphié en une unité dans le ms. (cf. DMF, AND jamés), sinon, on utilise les deux étiquettes séparément.
+la_sus, adv., à là dans TL
 laidement, adv., à lait1 dans TL
 largement, adv., à large dans TL
 lentement, adv., à lent1 dans TL
@@ -113,6 +115,7 @@ legierement, adv., à legier2 dans TL
 le+quel1, pr. interr.
 lieement, adv., à lié1 dans TL
 longement2, adv., à lonc dans TL
+madame, n.f., à dame dans TL
 malement, adv., à mal dans TL
 matement, adv., à mat dans TL
 mauvaisement, adv., à mauvais dans TL
@@ -120,6 +123,7 @@ menüement (entrée à menu dans TL)
 mescrëant 
 mespois, adj., entrée dans le DECT (mauvaise leçon, hapax de l'emploi adjectival)
 nicement, adv., à nice dans TL
+noblement, adv., à noble1 dans TL
 novelement2, TL à novel
 orgoillosement 
 or1+mier, subst.
