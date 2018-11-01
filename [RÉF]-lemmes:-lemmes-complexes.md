@@ -48,5 +48,6 @@ vint+un    1
 dis1+uit    1
 vint+trois    1
 dis1+set      1
+carante+sis2
 
 ````
