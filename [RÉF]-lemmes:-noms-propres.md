@@ -587,6 +587,7 @@ Seine	2
 Senechaul 	5
 Senlis
 Sesne     14
+Sevrin
 Simon	3
 Sinagon	1
 Soigne	1
