@@ -424,6 +424,7 @@ Menïant	1
 Meque	1
 Mer
 Mès
+Michel
 Migrados	4
 Miles	1
 Moçon
