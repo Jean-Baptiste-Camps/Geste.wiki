@@ -144,6 +144,10 @@ NOMB.=s|GENRE=n|CAS=r|DEGRE=c	singulier neutre régime comparatif ADJqua
 NOMB.=s|GENRE=n|CAS=r|DEGRE=p	singulier neutre régime positif ADJqua
 NOMB.=s|GENRE=n|CAS=r|DEGRE=s	singulier neutre régime superlatif ADJqua
 NOMB.=s|GENRE=n|CAS=r	singulier neutre régime PROrel,ADJind,ADJcar,ADJord,PROdem,PROind,PROcar,PROord,PROint,PROcom
+NOMB.=s|GENRE=x|CAS=n	singulier non applicable nominatif NOMpro (lieux uniquement)
+NOMB.=s|GENRE=x|CAS=r	singulier non applicable régime NOMpro (lieux uniquement)
+NOMB.=p|GENRE=x|CAS=n	pluriel non applicable nominatif NOMpro (lieux uniquement)
+NOMB.=p|GENRE=x|CAS=r	pluriel non applicable régime NOMpro (lieux uniquement)
 NOMB.=x|GENRE=x|CAS=x	non applicable non applicable non applicable VERppa (gérondif seul)
 DEGRE=-	non applicable ADVgen
 DEGRE=c	comparatif ADVgen
