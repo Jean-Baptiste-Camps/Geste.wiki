@@ -138,8 +138,7 @@ N.B. : Cattex a également un **que ADVgen**, « dans la négation restrictive
                     <span>pl</span>.</p></td>
                 <td colspan="6"><p
                    >vos, vus</p></td>
-                <td><p>vos1
-                    <span>[ou vos?]</span></p></td>
+                <td><p>vos</p></td>
             </tr>
             <tr>
                 <td><p><span
