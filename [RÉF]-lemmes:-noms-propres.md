@@ -604,11 +604,10 @@ Tartarun	1
 Taulas          1
 Tebald	1
 Termes	1
-Terri	3
 Terrion	1
 Tervagant	12
 Thiebaus	4
-Thierri	18
+Thierri	21
 Thomas
 Tïois   6
 Tir
