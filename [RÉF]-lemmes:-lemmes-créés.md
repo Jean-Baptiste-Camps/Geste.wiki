@@ -184,3 +184,7 @@ vivant, subst., à vivre1 dans TL
 voirement, adv., à `voir` dans TL
 volter, v., lemme présent dans le DMF, indiqué comme pbtique
 ````
+
+## Créations à débattre
+
+ausinques (GuiBourgG), (aussi), considéré comme forme de «aussi» par DEAF-pré.
