@@ -92,6 +92,7 @@ Baudoïn	2
 Baudri
 Baufort  	11
 Baugi
+Bauvere_(porte)	à Luiserne, cf. Langlois et GuiBourg
 Baviere	11
 Bealvez
 Beauvoisin
