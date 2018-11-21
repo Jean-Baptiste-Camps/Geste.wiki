@@ -12,6 +12,7 @@ Affricant	1
 Africain	1
 Afrique	3
 Agolant	9
+Agravain
 Aigremore	2
 Aigremunt	1
 Ais	2
@@ -240,6 +241,7 @@ Flandrine	4
 Floires
 Floovant 	170
 Flore 	33
+Florence
 Florete	11
 Flori
 Florïant	4
