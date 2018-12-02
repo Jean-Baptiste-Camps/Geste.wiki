@@ -18,7 +18,6 @@ Les lemmes suivants ont été rejetés
 |`sur1`        | `sor2`                | sur1 est avant tout un renvoi vers sor2 |
 |`trois1`        | `trois`                | trois2 est un renvoi |
 |`trois2`        | ø                | trois2 est un renvoi |
-|`vos`        | `vos1`                | modification faite pour suivre la pratique du lexique frolex (TreeTagger), mais probablement à corriger |
 |`afoler`      |`afoler1`    | Distinction de sens entre afoler1 > fullare et afoler2 > follis |
 |`afoler`      |`afoler2`    | Distinction de sens entre afoler1 > fullare et afoler2 > follis |
 |`apert`      |`apert1`    | Distinction de sens entre apert1, ouvert, découvert, et apert2, vif, agile |
