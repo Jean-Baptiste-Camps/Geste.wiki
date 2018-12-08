@@ -66,9 +66,11 @@ Auberi	9
 Aucipier	1
 Aude	7
 Augorie	14
+Aumarie
 Ausai	10
 Ausois
 Aüste	3
+Autefuille
 Auviler	1
 Avalois
 Avalon	1
@@ -345,7 +347,6 @@ Hardoïn	1
 Hardré	7
 Hates
 Haton	6
-Hautefoile
 Helis	1
 Heluïs
 Henri
@@ -389,7 +390,7 @@ L’Estoile	1
 Lambert	2
 Lancelin
 Landon	2
-Landri
+Landris
 Lanquadin	2
 Late
 Lavardin
