@@ -300,6 +300,7 @@ Garnerin
 Garnier	5
 Garsande	1
 Garsie	65
+Garsire
 Gascoigne	2
 Gascon	2
 Gatanie	1
@@ -360,6 +361,7 @@ Hervis
 Hongrie	1
 Honoré	1
 Hue	2
+Huges
 Huidelon	152
 Ienor 	1
 Iosselin
@@ -620,6 +622,7 @@ Samsun	16
 Samuel	2
 Sanlin	1
 Sanses	19
+Saradin
 Sarrasin	124
 Savari	8
 Sebile
@@ -692,6 +695,7 @@ Warochier
 Wissant	2
 Yder   11
 Ysoré	6
+Ysotard
 Yvain    157
 Yvoire	6
 Yvon	6
