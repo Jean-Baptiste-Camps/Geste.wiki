@@ -31,8 +31,10 @@ Almafez	1
 Almarie	4
 Alori	6
 Amachor	1
+Amant
 Amaudros	1
 Amaurri
+Amenaunt
 Amiens
 Amirez	3
 Amorazin	1
@@ -74,6 +76,7 @@ Avenant  	9
 Averenches	2
 Averse	1
 Avignon	1
+Aymeriet
 Babilonie	1
 Baiver	6
 Balan	6
@@ -107,6 +110,7 @@ Belisent	37
 Belliant	1
 Belveisin	1
 Benoas	1
+Benselin
 Berart	34
 Beraut
 Berengier	2
@@ -115,11 +119,13 @@ Berruiier	3
 Bertoloi	1
 Bertrant	95
 Betlïant	2
+Biais
 Biatrix
 Biaugeu
 Bigot	1
 Bisterne  	3
 Blachart	1
+Blancafort
 Bleives	1
 Boïdans	7
 Bonivam	1
@@ -130,15 +136,20 @@ Bordeaux	4
 Bordelois
 Borgogne	68
 Borguignon	6
+Borüier
 Bove	1
 Brabançon        1
 Brachant	1
+Brandis
 Bretaigne	4
 Breton	5
+Bricher
 Brihan	1
+Broiefort
 Bruiant	3
 Bruiieres
 Bucie	2
+Bueves
 Butor	1
 Caïfas	1
 Caïn	1
@@ -173,6 +184,7 @@ Cornicas	5
 Corpion	1
 Corsabrez	6
 Corteine	2
+Costantenoble
 Crespi
 Crestiien	2
 Crist	4
@@ -196,6 +208,7 @@ Dotalien  	1
 Douce-Joie	1
 Dragolan	15
 Droün	4
+Dunemarche
 Durendal	21
 Eaumont	3
 Egypte 	1
@@ -207,6 +220,7 @@ Emelon   	40
 Encumbrier	2
 Engelers	11
 Engleterre	2
+Epolis
 Erepuis	1
 Erumpez	1
 Escarflaires	1
@@ -215,6 +229,7 @@ Escler	13
 Escorfant	6
 Escorfaus	36
 Escot	1
+Esmerez
 Espagne	20
 Estampois	1
 Estorges	2
@@ -279,6 +294,7 @@ Ganor	1
 Garin	4
 Garinet
 Garlain
+Garnerin
 Garnier	5
 Garsande	1
 Garsie	65
@@ -289,6 +305,7 @@ Gaudin
 Gaunin	1
 Gautier	1
 Gefrei	5
+Gefron
 Gerin	2
 Gete	1
 Gile	5
@@ -307,7 +324,9 @@ Gorhant	1
 Grant
 Grece 	2
 Gregois     23
+Gremoarz
 Grieu       13
+Grifon
 Guaïte	1
 Guenes	1
 Gui 	245
@@ -317,13 +336,16 @@ Guilemer	5
 Guimer	3
 Guinemant	8
 Guion	1
+Guirres
 Gurtam  	1
 Haim
 Hainuier	1
 Halteclere	1
 Hardoïn	1
 Hardré	7
+Hates
 Haton	6
+Hautefoile
 Helis	1
 Heluïs
 Henri
@@ -348,6 +370,7 @@ Ivorie	1
 Jacobé 	1
 Jaques	1
 Jehan        55
+Jenvres
 Jherusalem	3
 Jhesu	30
 Joceaumes
@@ -366,6 +389,7 @@ L’Estoile	1
 Lambert	2
 Lancelin
 Landon	2
+Landri
 Lanquadin	2
 Late
 Lavardin
@@ -380,13 +404,16 @@ Lions
 Loerenc	4
 Lohereine  	1
 Loier	1
+Lonbart
 Longis	7
 Loon	6
+Loys
 Luceborc
 Ludie	1
 Luiserne	39
 Lumbardie	14
 Macabré	6
+Macer
 Mahumet	78
 Maine	1
 Malapris	1
@@ -409,6 +436,8 @@ Marsilie	6
 Martel
 Martine
 Martoires	1
+Mascon
+Masconois
 Mason
 Maucion	5
 Maudaires 	16
@@ -430,6 +459,7 @@ Mès
 Michel
 Migrados	4
 Miles	1
+Milon
 Moçon
 Monclin
 Mondaussois
@@ -450,6 +480,7 @@ Moran	3
 Moriane
 Morillon	2
 Morin	1
+Morlant
 Mortiséor  	1
 Motier	1
 Mouloon	2
@@ -521,8 +552,10 @@ Pinel	2
 Piscenie	1
 Plaiseïs
 Plesence	2
+Po
 Podras	1
 Poille	1
+Poillois
 Poinçon
 Poissi
 Poitevin	3
@@ -537,6 +570,7 @@ Rausier	1
 Reims	3
 Reiner	8
 Renaut
+Reste
 Ricard	2
 Richart	21
 Richier	196
@@ -553,6 +587,7 @@ Romaigne	1
 Romanie 	2
 Rome	3
 Rosette	4
+Rosne
 Rosie	1
 Rossillon
 Rotold	2
@@ -586,6 +621,7 @@ Sanlin	1
 Sanses	19
 Sarrasin	124
 Savari	8
+Sebile
 Seies	2
 Seine	2
 Senechaul 	5
@@ -598,6 +634,7 @@ Soigne	1
 Soissons
 Sulïant	1
 Sulie	3
+Surie
 Sydonie	1
 Tabarie	3
 Talot	5
@@ -648,7 +685,9 @@ Verdun
 Vermendois
 Vianne 	2
 Viennois	1
+Vinçant
 Volant	3
+Warochier
 Wissant	2
 Yder   11
 Ysoré	6
