@@ -9,7 +9,7 @@ Achar
 Adam	2
 Adragant	2
 Affricant	1
-Africain	1
+Africain	1M
 Afrique	3
 Agolant	9
 Agravain
@@ -28,13 +28,12 @@ Alier	2
 Alixandre	1
 Almaafle	3
 Almafez	1
-Almarie	4
+Almarie	4 (Aumarie)
 Alori	6
 Amachor	1
-Amant
+Amant	(Amenaunt, Amand, …)
 Amaudros	1
 Amaurri
-Amenaunt
 Amiens
 Amirez	3
 Amorazin	1
@@ -55,6 +54,7 @@ Arapater	6
 Archedeclin	1
 Ardenne  	5
 Ardenois  	6
+Areste  	(en Gascogne = Orthez en Béarn? cf. éd. Garin)
 Arinant	1
 Armagoc	2
 Artois	2
@@ -70,7 +70,6 @@ Aumarie
 Ausai	10
 Ausois
 Aüste	3
-Autefuille
 Auviler	1
 Avalois
 Avalon	1
@@ -127,7 +126,7 @@ Biaugeu
 Bigot	1
 Bisterne  	3
 Blachart	1
-Blancafort
+Blancafort	(Blanquafort, Blanquefort en Gironde)
 Bleives	1
 Boïdans	7
 Bonivam	1
@@ -142,10 +141,10 @@ Borüier
 Bove	1
 Brabançon        1
 Brachant	1
-Brandis
+Brandis	(Brandiz, = Brindisi)
 Bretaigne	4
 Breton	5
-Bricher
+Bricher	(monstre pour Richier?)
 Brihan	1
 Broiefort
 Bruiant	3
@@ -197,6 +196,7 @@ Dalise	1
 Dalu	2
 Damïant	1
 Damnedeu	65
+Danemarche	(Dunemarche…)
 Danemont	42
 Danois	18
 Davi	1
@@ -210,7 +210,6 @@ Dotalien  	1
 Douce-Joie	1
 Dragolan	15
 Droün	4
-Dunemarche
 Durendal	21
 Eaumont	3
 Egypte 	1
@@ -222,7 +221,6 @@ Emelon   	40
 Encumbrier	2
 Engelers	11
 Engleterre	2
-Epolis
 Erepuis	1
 Erumpez	1
 Escarflaires	1
@@ -299,8 +297,7 @@ Garlain
 Garnerin
 Garnier	5
 Garsande	1
-Garsie	65
-Garsire
+Garsie	65 (Garsire)
 Gascoigne	2
 Gascon	2
 Gatanie	1
@@ -309,6 +306,7 @@ Gaunin	1
 Gautier	1
 Gefrei	5
 Gefron
+Gennes	(Genvres, Jenvres, etc., = Genève ou Gênes; fief de Renier de Gennes)
 Gerin	2
 Gete	1
 Gile	5
@@ -327,7 +325,7 @@ Gorhant	1
 Grant
 Grece 	2
 Gregois     23
-Gremoarz
+Grimoarz (Gremoarz, ...)
 Grieu       13
 Grifon
 Guaïte	1
@@ -339,15 +337,15 @@ Guilemer	5
 Guimer	3
 Guinemant	8
 Guion	1
-Guirres
+Guirres	?
 Gurtam  	1
 Haim
 Hainuier	1
 Halteclere	1
 Hardoïn	1
 Hardré	7
-Hates
-Haton	6
+Hates	(Hates, Haton, …)
+Hautefoille (Autefuille, Hautefoile, Hautefueille...)
 Helis	1
 Heluïs
 Henri
@@ -360,12 +358,12 @@ Hertald	1
 Hervis 
 Hongrie	1
 Honoré	1
-Hue	2
-Huges
+Hue	2 (Huges, Hugue, Huon, Hues, Hugon,…)
 Huidelon	152
 Ienor 	1
 Iosselin
 Inde	2
+Ipolice	(Ipoliz, Polis, Police, Epolis, Epoliz, etc., = Spolète)
 Irois    2
 Isoart	1
 Issère
@@ -373,7 +371,6 @@ Ivorie	1
 Jacobé 	1
 Jaques	1
 Jehan        55
-Jenvres
 Jherusalem	3
 Jhesu	30
 Joceaumes
@@ -407,16 +404,16 @@ Lions
 Loerenc	4
 Lohereine  	1
 Loier	1
-Lonbart
+Lombart
 Longis	7
 Loon	6
-Loys
+Loys (Louis,....)
 Luceborc
 Ludie	1
 Luiserne	39
 Lumbardie	14
 Macabré	6
-Macer
+Macaire	(Macer,…)
 Mahumet	78
 Maine	1
 Malapris	1
@@ -458,11 +455,11 @@ Mellee	8
 Menïant	1
 Meque	1
 Mer
+Merlin
 Mès
 Michel
 Migrados	4
-Miles	1
-Milon
+Miles	(Milon)
 Moçon
 Monclin
 Mondaussois
@@ -483,7 +480,7 @@ Moran	3
 Moriane
 Morillon	2
 Morin	1
-Morlant
+Morlant	(ville de Gascogne, peut-être Morlaas, cf. éd. Garin)
 Mortiséor  	1
 Motier	1
 Mouloon	2
@@ -555,13 +552,13 @@ Pinel	2
 Piscenie	1
 Plaiseïs
 Plesence	2
-Po
 Podras	1
 Poille	1
-Poillois
+Poillois	(habitant des Pouilles?)
 Poinçon
 Poissi
 Poitevin	3
+Pol
 Pontis
 Pré
 Priant	1
@@ -573,7 +570,6 @@ Rausier	1
 Reims	3
 Reiner	8
 Renaut
-Reste
 Ricard	2
 Richart	21
 Richier	196
@@ -622,8 +618,7 @@ Samsun	16
 Samuel	2
 Sanlin	1
 Sanses	19
-Saradin
-Sarrasin	124
+Sarrasin	124 (Saradin, ...)
 Savari	8
 Sebile
 Seies	2
@@ -688,13 +683,13 @@ Verdun
 Vermendois
 Vianne 	2
 Viennois	1
-Vinçant
+Vincent	(Vinçant, ...)
 Volant	3
-Warochier
+Warochier (Varochier….)
 Wissant	2
 Yder   11
 Ysoré	6
-Ysotard
+Ysotart
 Yvain    157
 Yvoire	6
 Yvon	6
