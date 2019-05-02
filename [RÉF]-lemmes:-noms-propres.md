@@ -637,8 +637,7 @@ Sinagon	1
 Soigne	1
 Soissons
 Sulïant	1
-Sulie	3
-Surie
+Syrie	(Surie, Sulie)
 Sydonie	1
 Tabarie	3
 Talot	5
