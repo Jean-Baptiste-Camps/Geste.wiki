@@ -13,7 +13,8 @@ Les lemmes suivants ont été rejetés
 |`pere2`       | ø                     | renvoi à pejor |
 |`pont1`       | ø                     | Erreur: pas d'entrées pont1, mais deux renvois avant l'entrée pont unique |
 |`pont2`       | `pont`                | Entrée pont en fait unique |
-|`rechief_(de)`       | `de+rechief`                | aménagement de la vedette (cf. DÉAF) |
+|`rechief_(de)`       | `rechief`                | quand utilisé seul |
+|`rechief_(de)`       | `de+rechief`                | quand utilisé en combinaison (cf. DÉAF) |
 |`saint1`       | `saint`                | Entrée saint en fait unique |
 |`saint2`       | ø                | Renvoi et non entrée |
 |`sur1`        | `sor2`                | sur1 est avant tout un renvoi vers sor2 |
