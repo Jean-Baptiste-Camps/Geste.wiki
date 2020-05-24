@@ -359,3 +359,5 @@ Se rapporter à la section des référentiels sur ce wiki.
 Selon la norme Cattex, les participes présents doivent être indiqués en tant que tels dans MS, sauf certaines exceptions, explicitées dans le manuel, pour lesquelles l'écart avec le verbe justifie de les étiqueter en adj en MS (et toujours VERppa en M).
 
 Comment traiter le cas des locutions adverbiales, du type « en haut » ?
+
+Distinguer `apert` VERppe de `aparoir` (<APERIRE), ouverte, claire, évidente, de `apert` ADJqua (<APERTUS/EXPERTUS), agile, vif, rapide.
