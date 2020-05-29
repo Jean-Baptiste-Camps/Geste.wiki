@@ -22,6 +22,7 @@ aigrement
 adureement, lemme de Godefroy (absent de TL)
 aigrement
 äireement, adv., à äirier dans TL
+alcade, s.m., (formes «aucas), < al quadi, al caid
 almaafle, terme propre à Otinel (lemme provisoire)
 amïablement, adv., à amïable dans TL
 angoissosement, (entrée angoissos TL)
